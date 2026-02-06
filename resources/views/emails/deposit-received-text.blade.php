@@ -1,0 +1,1 @@
+Deposit of {{ $transaction->amount }} XRP received. Under review.

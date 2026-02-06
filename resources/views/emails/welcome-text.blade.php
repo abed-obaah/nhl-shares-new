@@ -1,0 +1,1 @@
+Email confirmed. Next: verify ID, then deposit XRP to start.

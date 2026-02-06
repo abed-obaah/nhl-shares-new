@@ -1,0 +1,1 @@
+Your account is verified. Deposit XRP to start buying.

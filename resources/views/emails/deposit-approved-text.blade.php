@@ -1,0 +1,1 @@
+Deposit of {{ $transaction->amount }} XRP approved. Status: Completed.

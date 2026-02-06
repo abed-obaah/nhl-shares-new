@@ -1,0 +1,1 @@
+Hi {{ $user->first_name }}, verify your email: {{ $url }} (expires in 30 minutes).

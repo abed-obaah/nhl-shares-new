@@ -1,0 +1,1 @@
+Withdrawal of {{ $transaction->amount }} XRP completed. Tx: {{ $transaction->tx_id }}

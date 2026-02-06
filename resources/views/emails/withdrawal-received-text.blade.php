@@ -1,0 +1,1 @@
+Withdrawal request of {{ $transaction->amount }} XRP received.
